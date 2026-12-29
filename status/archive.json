@@ -1,14 +1,16 @@
 {
-  "checkedAt": "2026-12-28T11:40:14.949Z",
+  "checkedAt": "2026-12-29T11:09:15.979Z",
   "entries": {
     "3d-lucy-zip": {
-      "state": "ok",
-      "http": 206,
+      "state": "failing",
+      "http": 0,
       "size": 44904313,
-      "contentType": "application/zip",
-      "cors": true,
+      "contentType": null,
+      "cors": false,
       "lastOk": "2026-12-28",
-      "failCount": 0
+      "failCount": 1,
+      "failingSince": "2026-12-29",
+      "error": "Timed out after 40000 ms"
     },
     "archive-blender-bbb-1080-mov-zip": {
       "state": "ok",
@@ -16,7 +18,7 @@
       "size": 725106348,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-blender-bbb-1080-zip": {
@@ -25,7 +27,7 @@
       "size": 275524128,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-blender-bbb-320-zip": {
@@ -34,7 +36,7 @@
       "size": 64657225,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-blender-bbb-4k-zip": {
@@ -43,7 +45,7 @@
       "size": 671868845,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-blender-bbb-720-ogg-zip": {
@@ -52,7 +54,7 @@
       "size": 196898884,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-blender-sintel-iso": {
@@ -61,7 +63,7 @@
       "size": 1593180160,
       "contentType": "application/octet-stream",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-blender-tos-ost-zip": {
@@ -70,7 +72,7 @@
       "size": 20891745,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-node-js-20-10-0-installer-msi": {
@@ -79,7 +81,7 @@
       "size": 26607616,
       "contentType": "application/x-msi",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-node-js-20-10-0-linux-x64-tarxz": {
@@ -88,7 +90,7 @@
       "size": 25470060,
       "contentType": "application/x-xz",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-node-js-20-10-0-macos-installer-pkg": {
@@ -97,7 +99,7 @@
       "size": 73736878,
       "contentType": "application/x-xar",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-node-js-20-10-0-source-targz": {
@@ -106,7 +108,7 @@
       "size": 88359142,
       "contentType": "application/gzip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-node-js-20-10-0-windows-x64-7z": {
@@ -115,7 +117,7 @@
       "size": 18867114,
       "contentType": "application/x-7z-compressed",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-node-js-20-10-0-windows-x64-zip": {
@@ -124,7 +126,7 @@
       "size": 29655486,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-python-3-12-0-source-tarxz": {
@@ -133,7 +135,7 @@
       "size": 20575020,
       "contentType": "application/octet-stream",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-python-3-12-0-source-tgz": {
@@ -142,7 +144,7 @@
       "size": 27195214,
       "contentType": "application/octet-stream",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "archive-python-3-12-0-windows-installer-exe": {
@@ -151,7 +153,7 @@
       "size": 26507904,
       "contentType": "application/octet-stream",
       "cors": false,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-bzip2-bz2": {
@@ -160,7 +162,7 @@
       "size": 14,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-gzip-gz": {
@@ -169,7 +171,7 @@
       "size": 20,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-gzip-name-gz": {
@@ -178,7 +180,7 @@
       "size": 22,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-rar14-rar": {
@@ -187,7 +189,7 @@
       "size": 29,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-rar4-rar": {
@@ -196,7 +198,7 @@
       "size": 53,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-rar5-rar": {
@@ -205,7 +207,7 @@
       "size": 65,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-tar-tar": {
@@ -214,7 +216,7 @@
       "size": 512,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     },
     "small-zip-zip": {
@@ -223,7 +225,7 @@
       "size": 22,
       "contentType": "application/zip",
       "cors": true,
-      "lastOk": "2026-12-28",
+      "lastOk": "2026-12-29",
       "failCount": 0
     }
   }
