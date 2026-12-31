@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T10:58:10.924Z",
+  "checkedAt": "2026-12-31T11:12:56.189Z",
   "entries": {
     "archive-eicar-zip": {
       "state": "ok",
@@ -7,7 +7,7 @@
       "size": 184,
       "contentType": "application/zip",
       "cors": false,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failCount": 0
     },
     "security-eicar": {
@@ -16,7 +16,7 @@
       "size": 68,
       "contentType": null,
       "cors": false,
-      "lastOk": "2026-12-30",
+      "lastOk": "2026-12-31",
       "failCount": 0
     }
   }
