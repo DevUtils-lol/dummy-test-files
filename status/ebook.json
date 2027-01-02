@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T11:15:42.224Z",
+  "checkedAt": "2027-01-02T10:38:04.567Z",
   "entries": {
     "ebook-alice-epub": {
       "state": "ok",
@@ -7,28 +7,26 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "ebook-pride-and-prejudice-html-html": {
       "state": "ok",
       "http": 206,
-      "size": 857459,
+      "size": 852891,
       "contentType": "text/html; charset=utf-8",
       "cors": false,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "ebook-pride-and-prejudice-kindle-kf8-azw3": {
-      "state": "failing",
+      "state": "ok",
       "http": 206,
-      "size": 1940532,
+      "size": 26420920,
       "contentType": "application/x-mobipocket-ebook",
       "cors": false,
-      "lastOk": "2026-12-21",
-      "failCount": 11,
-      "failingSince": "2026-12-22",
-      "error": "Size changed: expected 25335116, got 1940532"
+      "lastOk": "2027-01-02",
+      "failCount": 0
     },
     "ebook-pride-and-prejudice-plain-text-txt": {
       "state": "ok",
@@ -36,7 +34,7 @@
       "size": 772479,
       "contentType": "text/plain; charset=utf-8",
       "cors": false,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "ebook-pride-and-prejudice-text-only-epub": {
@@ -45,7 +43,7 @@
       "size": 611793,
       "contentType": "application/epub+zip",
       "cors": false,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "ebook-pride-and-prejudice-with-images-epub": {
@@ -55,7 +53,7 @@
       "contentType": "application/epub+zip",
       "cors": false,
       "lastOk": "2026-12-21",
-      "failCount": 11,
+      "failCount": 12,
       "failingSince": "2026-12-22",
       "error": "Size changed: expected 24835578, got 583157"
     },
@@ -65,7 +63,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-azw3-around-the-world-in-28-languages": {
@@ -74,7 +72,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-azw3-famouspaintings": {
@@ -83,7 +81,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-azw3-sample1": {
@@ -92,7 +90,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-azw3-sway": {
@@ -101,7 +99,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-epub-around-the-world-in-28-languages": {
@@ -110,7 +108,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-epub-famouspaintings": {
@@ -119,7 +117,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-epub-sample1": {
@@ -128,7 +126,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-epub-sway": {
@@ -137,7 +135,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-fb2-alices-adventures-in-wonderland": {
@@ -146,7 +144,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-fb2-around-the-world-in-28-languages": {
@@ -155,7 +153,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-fb2-famouspaintings": {
@@ -164,7 +162,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-fb2-sample1": {
@@ -173,7 +171,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-fb2-sway": {
@@ -182,7 +180,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-lrf-alices-adventures-in-wonderland": {
@@ -191,7 +189,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-lrf-around-the-world-in-28-languages": {
@@ -200,7 +198,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-lrf-famouspaintings": {
@@ -209,7 +207,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-lrf-sample1": {
@@ -218,7 +216,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-lrf-sway": {
@@ -227,7 +225,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-mobi-alices-adventures-in-wonderland": {
@@ -236,7 +234,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-mobi-around-the-world-in-28-languages": {
@@ -245,7 +243,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-mobi-famouspaintings": {
@@ -254,7 +252,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-mobi-sample1": {
@@ -263,7 +261,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-mobi-sway": {
@@ -272,7 +270,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-pdb-alices-adventures-in-wonderland": {
@@ -281,7 +279,7 @@
       "size": null,
       "contentType": "application/x-pilot",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-pdb-around-the-world-in-28-languages": {
@@ -290,7 +288,7 @@
       "size": null,
       "contentType": "application/x-pilot",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-pdb-famouspaintings": {
@@ -299,7 +297,7 @@
       "size": null,
       "contentType": "application/x-pilot",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-pdb-sample1": {
@@ -308,7 +306,7 @@
       "size": null,
       "contentType": "application/x-pilot",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-pdb-sway": {
@@ -317,7 +315,7 @@
       "size": null,
       "contentType": "application/x-pilot",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-snb-alices-adventures-in-wonderland": {
@@ -326,7 +324,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-snb-around-the-world-in-28-languages": {
@@ -335,7 +333,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-snb-famouspaintings": {
@@ -344,7 +342,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-snb-sample1": {
@@ -353,7 +351,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     },
     "fs-snb-sway": {
@@ -362,7 +360,7 @@
       "size": null,
       "contentType": "application/octet-stream",
       "cors": true,
-      "lastOk": "2027-01-01",
+      "lastOk": "2027-01-02",
       "failCount": 0
     }
   }
