@@ -1,7 +1,7 @@
 {
  "format": 1,
- "build": "748531621f",
- "checkedAt": "2027-01-01T11:15:42.224Z",
+ "build": "2b683f969e",
+ "checkedAt": "2027-01-02T10:38:04.567Z",
  "total": 1029,
  "sources": {
   "3d-test-models": {
@@ -334,9 +334,9 @@
    "count": 149,
    "shards": [
     {
-     "path": "shards/audio-0.a1c69ebdab.json",
+     "path": "shards/audio-0.0e0dca5df3.json",
      "count": 149,
-     "bytes": 43907
+     "bytes": 43982
     }
    ]
   },
@@ -345,7 +345,7 @@
    "count": 204,
    "shards": [
     {
-     "path": "shards/image-0.6f18e30725.json",
+     "path": "shards/image-0.b7bf01dd9b.json",
      "count": 204,
      "bytes": 64885
     }
@@ -378,9 +378,9 @@
    "count": 72,
    "shards": [
     {
-     "path": "shards/data-0.71b691acdb.json",
+     "path": "shards/data-0.af383170a3.json",
      "count": 72,
-     "bytes": 22586
+     "bytes": 22675
     }
    ]
   },
@@ -411,9 +411,9 @@
    "count": 40,
    "shards": [
     {
-     "path": "shards/ebook-0.2efe40acd9.json",
+     "path": "shards/ebook-0.2f74acaf45.json",
      "count": 40,
-     "bytes": 11203
+     "bytes": 11094
     }
    ]
   },
@@ -451,6 +451,6 @@
    ]
   }
  ],
- "commit": "6f5f0d6c23b90d7793bacce3c5f5a8fb95649bc5",
- "publishedAt": "2027-01-01T11:16:15.012Z"
+ "commit": "54a3aee088220cff9d36043b4f41330845b4a66b",
+ "publishedAt": "2027-01-02T10:38:17.514Z"
 }
